@@ -1,0 +1,20 @@
+{
+  "name": "forest-alert-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:ingest": "node insertLog.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.5.0",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.15.2",
+    "socket.io": "^4.7.5",
+    "zod": "^3.23.8"
+  }
+}
